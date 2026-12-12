@@ -1,9 +1,9 @@
-# ONE OCEAN brand assets
+# Ocean Commons brand assets
 
-Official ONE OCEAN logos and community icons.
+Official Ocean Commons logos and community icons.
 
-- `logo/`: logo and symbol, white (for dark backgrounds) and deep water (for light backgrounds), SVG and PNG.
-- `kit/`: the full brand kit (horizontal, stacked, symbol; every color; SVG, PNG, PDF; ready-made sizes) and a one-page guide.
-- `swarm-icons/`: icons for the ONE OCEAN community rooms.
+- `logo/`: the main logo and the symbol (rings), white for dark backgrounds and deep water for light backgrounds, SVG and PNG.
+- `kit/`: the full kit: one-line, stacked and badge logos, symbol, avatars, app icons, favicon and a link-preview image. See `kit/README.txt`.
+- `swarm-icons/`: icons for the community rooms in the Harbor.
 
-Colors: deep water #061B28, foam #C3EDDB, sea green #176457, paper #F4F6EF.
+Colors: deep water #061B28, foam #C3EDDB, sea green #176457, paper #F4F6EF. Wordmark: Fraunces. Interface text: DM Sans.
